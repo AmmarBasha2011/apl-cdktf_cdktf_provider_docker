@@ -1,0 +1,20 @@
+{
+  "name": "cdktf_cdktf_provider_docker",
+  "package": "cdktf-cdktf-provider-docker",
+  "version": "1.0.0",
+  "title": "مكتبة cdktf_cdktf_provider_docker للغة APL",
+  "description": "مكتبة cdktf_cdktf_provider_docker للغة APL. كلمات عربية للغة APL تلف حزمة cdktf_cdktf_provider_docker.",
+  "entry": "cdktf_cdktf_provider_docker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdktf-cdktf-provider-docker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdktf_cdktf_provider_docker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdktf_cdktf_provider_docker"
+}
